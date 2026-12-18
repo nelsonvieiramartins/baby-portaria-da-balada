@@ -1,4 +1,4 @@
-# 🥊 Baby — Portaria da Balada
+# 🥊 Baby — Entrada do Show do Slayer
 
 Beat'em up 2D no navegador, criado com IA: sprites Cartoon HD geradas e
 animadas frame a frame, cenário pintado, som sintetizado via WebAudio.
